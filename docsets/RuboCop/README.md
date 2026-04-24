@@ -1,6 +1,13 @@
-RuboCop Docset
-==============
+# Rubocop docsets
 
-* Created by [milouse](https://github.com/milouse)
-* Please see [my dedicated repository](https://github.com/milouse/dash-rubocop)
-  to find out how to build this docset yourself with my script.
+Build requirements: `ruby`, `docker`, `dashing`
+
+Build instructions:
+```shell
+git clone https://github.com/toy/rubocop-docset-builder.git
+cd github-actions-docset-builder
+bundle install
+bundle exec rake
+```
+
+Scripts created by [Ivan Kuchin](https://github.com/toy)
